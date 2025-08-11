@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Health Report</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='F:\ml project\flask\static\style.css') }}">
+</head>
+<body>
+  <header>
+    <h1>Your Health Report</h1>
+  </header>
+
+  <div class="container">
+    <h2>Summary of Results</h2>
+    <p><strong>Age:</strong> {{ age }}</p>
+    <p><strong>Blood Pressure:</strong> {{ bp }} mmHg</p>
+    <p><strong>Blood Sugar:</strong> {{ bs }} mg/dL</p>
+    <p><strong>Serum Creatinine:</strong> {{ sc }} mg/dL</p>
+    <p><strong>Albumin:</strong> {{ alb }} g/dL</p>
+
+    <a class="btn" href="/">Go Back to Home</a>
+  </div>
+
+  <footer>
+    &copy; 2025 CKD Prediction System
+  </footer>
+</body>
+</html>

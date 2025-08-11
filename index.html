@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CKD Prediction System</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='F:\ml project\flask\static\style.css') }}">
+</head>
+<body>
+  <header>
+    <h1>Chronic Kidney Disease Prediction</h1>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/predict">Predict</a>
+      <a href="/report">Report</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h2>Welcome to CKD Prediction System</h2>
+    <p>This system helps predict the possibility of Chronic Kidney Disease based on your health parameters. Early detection can help in timely treatment and better health outcomes.</p>
+
+    <img src="{{ url_for('static', filename='ckd1.jpeg') }}" style="width:100%; max-height:300px; object-fit:cover; border-radius:10px; margin-top:20px;">
+
+    <a class="btn" href="/predict">Start Prediction</a>
+  </div>
+
+  <footer>
+    &copy; 2025 CKD Prediction System. All rights reserved.
+  </footer>
+</body>
+</html>

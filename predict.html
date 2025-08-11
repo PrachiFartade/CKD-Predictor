@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Predict CKD</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='F:\ml project\flask\static\style.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='F:\ml project\flask\static\predict.css') }}">
+</head>
+<body>
+  <header>
+    <h1>CKD Prediction</h1>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/predict">Predict</a>
+      <a href="/report">Report</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <form action="/result" method="POST">
+      <label>Blood Pressure (mmHg):</label>
+      <input type="number" name="blood_pressure" step="0.1" required>
+
+      <label>Blood Urea (mg/dL):</label>
+      <input type="number" name="blood_urea" step="0.1" required>
+
+      <label>Serum Creatinine (mg/dL):</label>
+      <input type="number" name="serum_creatinine" step="0.1" required>
+
+      <label>Sodium (mEq/L):</label>
+      <input type="number" name="sodium" step="0.1" required>
+
+      <label>Potassium (mEq/L):</label>
+      <input type="number" name="potassium" step="0.1" required>
+
+      <label>Haemoglobin (g/dL):</label>
+      <input type="number" name="heamoglobin" step="0.1" required>
+
+      <label>Packed Cell Volume (%):</label>
+      <input type="number" name="packed_cell_volume" step="0.1" required>
+
+      <label>Albumin (g/dL):</label>
+      <input type="number" name="albumin" step="0.1" required>
+
+      <button type="submit">Predict Now</button>
+    </form>
+  </div>
+
+  <footer>
+    &copy; 2025 CKD Prediction System
+  </footer>
+</body>
+</html>
+
+

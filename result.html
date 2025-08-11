@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prediction Result</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='F:\ml project\flask\static\style.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='F:\ml project\flask\static\result.css') }}">
+</head>
+<body>
+  <header>
+    <h1>Prediction Result</h1>
+  </header>
+
+  <div class="container">
+    <div class="result-box">
+      {% if prediction == 1 %}
+        <h2 class="result-positive">⚠ High risk of CKD detected!</h2>
+        <p>Please consult a healthcare provider immediately for further tests.</p>
+        <img src="{{ url_for('static', filename='ckd2.jpeg') }}" style="width:100%; border-radius:10px; margin-top:20px;">
+      {% else %}
+        <h2 class="result-negative">✅ No CKD detected.</h2>
+        <p>Maintain a healthy lifestyle to keep your kidneys healthy.</p>
+        <img src="{{ url_for('static', filename='ckd3.jpeg') }}" style="width:100%; border-radius:10px; margin-top:20px;">
+      {% endif %}
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 CKD Prediction System
+  </footer>
+</body>
+</html>
